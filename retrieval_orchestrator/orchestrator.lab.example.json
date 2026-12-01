@@ -1,0 +1,32 @@
+{
+  "temporary_local_shaft_reference_deg": 40,
+  "temporary_local_shaft_sign": -1,
+  "directions": {
+    "front": [1, 0, 0],
+    "back": [-1, 0, 0],
+    "right": [0, 1, 0],
+    "left": [0, -1, 0],
+    "top": [0, 0, 1]
+  },
+  "direction_tolerance_deg": 35,
+  "capture_pairs": 12,
+  "duration_s": 5,
+  "rotation_s_per_90_deg": 5,
+  "tilt_move_multiplier": 2,
+  "standoff_mm": 40,
+  "clearance_mm": 30,
+  "staging_mm": [0, 0, -370],
+  "table_up": [0, 0, 1],
+  "placement_offset_mm": 150,
+  "jog_step_mm": 10,
+  "jog_total_mm": 25,
+  "tool_offset_m": [0, 0, 0],
+  "symmetric_jaws": false,
+  "hand_model": {
+    "max_opening_m": 0.085,
+    "finger_length_m": 0.053,
+    "wrist_corridor_m": 0.1,
+    "finger_clearance_m": 0.003,
+    "palm_clearance_m": 0.004
+  }
+}

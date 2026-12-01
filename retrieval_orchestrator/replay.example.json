@@ -1,0 +1,35 @@
+{
+  "capture": {
+    "data_root": "kinect_calibration/modular_code/data/lab",
+    "scene_id": "REPLACE_WITH_SAVED_SCENE_ID",
+    "registration_id": "REPLACE_WITH_SAVED_ROBOT_REGISTRATION_ID"
+  },
+  "target": {
+    "object_id": 1
+  },
+  "hand_model": {
+    "max_opening_m": 0.085,
+    "finger_length_m": 0.053,
+    "wrist_corridor_m": 0.1,
+    "finger_clearance_m": 0.003,
+    "palm_clearance_m": 0.004
+  },
+  "previews": {
+    "controller_settings": "delta_gripper_joint_controller/new_farjad_pipeline_local_lab_pc/configs/simulation_nominal.json",
+    "tool_offset_m": [
+      0,
+      0,
+      0
+    ],
+    "symmetric_jaws": true,
+    "duration_s": 5,
+    "directions": {
+      "top": [
+        0,
+        0,
+        1
+      ]
+    },
+    "max_direction_error_deg": 35
+  }
+}

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="orchestrator-token" content="__TOKEN__">
+  <title>Retrieval orchestrator</title>
+  <link rel="stylesheet" href="/static/console.css">
+  <script defer src="/static/console.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div><strong>Retrieval orchestrator</strong><span id="mode"></span></div>
+    <button id="stop" class="danger" hidden>Request robot stop</button>
+  </header>
+  <main>
+    <div id="error" class="notice error" role="alert" hidden></div>
+    <section id="setup" class="panel">
+      <h1>Start an episode</h1>
+      <p class="muted">Set up the cameras and robot in their standalone panels. Choose the annotated Kinect scene and the plan produced from its images.</p>
+      <form id="start">
+        <label>Workspace <select id="workspace" required></select></label>
+        <label>Saved scene <select id="scene" required></select></label>
+        <label>Agentic final answer <input type="file" id="plan" accept=".json,application/json" required></label>
+        <div id="directions" class="axes"></div>
+        <label class="check"><input id="binding" type="checkbox" required> I confirm the plan matches the selected scene’s labelled images and that the directions match the robot frame.</label>
+        <div class="controls"><button type="submit">Create episode</button><button id="refresh-setup" type="button" class="secondary">Reload workspaces</button></div>
+      </form>
+    </section>
+    <section id="episode" class="layout" hidden>
+      <aside id="sequence" class="panel"></aside>
+      <section id="review" class="panel"></section>
+    </section>
+  </main>
+</body>
+</html>
